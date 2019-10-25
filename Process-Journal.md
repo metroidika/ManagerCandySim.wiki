@@ -1,8 +1,12 @@
-### 2019-10-18 16:05
+# 2019-10-24 20:16
+## Current State:
+The project is capable of running indefinitely and the issue causing crashes has been resolved. The game victory calculations has been modified to take the current season into account so it isn't as luck based as before.
+
+# 2019-10-18 16:05
 
 First upload. 
 
-# Current State:
+## Current State:
 The project is capable of running a single input loop and calculate accordingly. The Scanner however cuts out when the first loop comes to an end.
 
 The actual values will also need adjustment.
