@@ -1,3 +1,8 @@
+# 2019-11-2 12:54
+## Current State:
+Additions to make:
+Transfer project to Unity and C#. Add proper menu to input parameters with changing monetary value. Show changes in statistics in real time.
+
 # 2019-10-24 20:16
 ## Current State:
 The project is capable of running indefinitely and the issue causing crashes has been resolved. The game victory calculations has been modified to take the current season into account so it isn't as luck based as before.
