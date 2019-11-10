@@ -1,3 +1,8 @@
+# 2019-11-2 13:09
+## Current State:
+Additions to make:
+Change to 16 game intervals in the season. Reduce severity of gains/losses. 
+
 # 2019-11-2 12:54
 ## Current State:
 Additions to make:
